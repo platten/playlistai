@@ -8,7 +8,7 @@ require (
 	github.com/edsrzf/mmap-go v1.2.0
 	github.com/google/uuid v1.6.0
 	github.com/hajimehoshi/go-mp3 v0.3.4
-	github.com/klauspost/compress v1.20.0
+	github.com/klauspost/compress v1.20.2
 	github.com/mattn/go-runewidth v0.0.20
 	github.com/pterm/pterm v0.12.83
 	github.com/ulikunitz/xz v0.5.15
