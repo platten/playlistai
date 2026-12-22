@@ -1,7 +1,7 @@
 # Developer export/parity environment only. Install torch's CPU wheel from
 # https://download.pytorch.org/whl/cpu separately; never package this environment.
 torch==2.13.0
-transformers==5.10.1
+transformers==5.25.0
 onnx==1.22.0
 onnxruntime==1.26.0
 numpy==2.3.4
