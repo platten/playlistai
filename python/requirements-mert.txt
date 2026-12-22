@@ -1,6 +1,6 @@
 # Maintainer export only; tested with CPython 3.12. No runtime Python dependency.
 torch==2.13.0
-transformers==5.10.1
+transformers==5.25.0
 tokenizers==0.22.2
 onnx==1.22.0
 onnxruntime==1.26.0
